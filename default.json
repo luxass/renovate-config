@@ -123,5 +123,5 @@
     "pnpmDedupe"
   ],
   "automergeStrategy": "squash",
-  "automergeType": "branch"
+  "automergeType": "pr"
 }
